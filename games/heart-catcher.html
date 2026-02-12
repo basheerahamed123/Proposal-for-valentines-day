@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💝 Heart Catcher 💝</title>
+    <link rel="stylesheet" href="games.css">
+</head>
+
+<body>
+    <canvas id="particles-canvas"></canvas>
+
+    <div class="game-container">
+        <div class="game-header">
+            <h1>💝 Heart Catcher 💝</h1>
+            <p>Catch the falling hearts and score points!</p>
+        </div>
+
+        <div class="game-info">
+            <div class="info-item">
+                <span class="info-label">Score</span>
+                <span class="info-value" id="score">0</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Lives</span>
+                <span class="info-value" id="lives">❤️❤️❤️</span>
+            </div>
+        </div>
+
+        <canvas id="game-canvas" class="game-canvas" width="600" height="500"></canvas>
+
+        <div id="game-over" class="game-over hidden">
+            <h2>Game Over! 💔</h2>
+            <p style="font-size: 1.5rem; margin: 1rem 0;">
+                Final Score: <span id="final-score">0</span>
+            </p>
+            <button class="btn btn-primary" onclick="restartGame()">Play Again</button>
+            <button class="btn btn-secondary" onclick="window.location.href='../index.html'">Back to Home</button>
+        </div>
+
+        <div class="game-nav">
+            <button class="btn btn-secondary" onclick="restartGame()">🔄 Restart</button>
+            <button class="btn btn-primary" onclick="window.location.href='../index.html'">← Back to Home</button>
+        </div>
+    </div>
+
+    <script src="heart-catcher.js"></script>
+</body>
+
+</html>

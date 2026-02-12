@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A special Valentine's Day proposal with love and fun games">
+    <meta name="keywords" content="valentine, proposal, love, romance, games">
+    <meta name="author" content="Your Name">
+    <title>💖 Will You Be My Valentine? 💖</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Particle Background Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Main Proposal Section -->
+    <section id="proposal" class="section hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="fade-in">Will You Be My Valentine? 💕</h1>
+                <p class="fade-in">
+                    You make every day brighter, every moment sweeter, and every heartbeat stronger.
+                    I can't imagine celebrating this special day with anyone else but you.
+                </p>
+                <p class="fade-in">
+                    So here's my question, the one that's been on my mind , Will you be my Valentine for rest of your
+                    life?
+                </p>
+
+                <div class="button-group">
+                    <button id="yes-btn" class="btn btn-primary heartbeat">
+                        Yes! 💖
+                    </button>
+                    <button id="no-btn" class="btn btn-secondary">
+                        No 😢
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Message (Hidden Initially) -->
+    <section id="success" class="section hidden">
+        <div class="container text-center">
+            <div class="glass-card">
+                <h1 class="fade-in">🎉 You Made Me The Happiest! 🎉</h1>
+                <p class="fade-in" style="font-size: 1.5rem; margin: 2rem 0;">
+                    I knew you'd say yes! ❤️<br>
+                    Now let's celebrate with some fun games!
+                </p>
+                <button id="games-btn" class="btn btn-primary pulse">
+                    Let's Play Games! 🎮
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="section hidden">
+        <div class="container">
+            <h2 class="text-center mb-5">Choose Your Game 🎮</h2>
+            <div class="games-grid">
+                <!-- Memory Game -->
+                <div class="game-card" onclick="window.location.href='games/memory-game.html'">
+                    <span class="game-icon">🧠</span>
+                    <h3>Memory Match</h3>
+                    <p>Test your memory with romantic cards!</p>
+                </div>
+
+                <!-- Love Calculator -->
+                <div class="game-card" onclick="window.location.href='games/love-calculator.html'">
+                    <span class="game-icon">💘</span>
+                    <h3>Love Calculator</h3>
+                    <p>Calculate our love compatibility!</p>
+                </div>
+
+                <!-- Heart Catcher -->
+                <div class="game-card" onclick="window.location.href='games/heart-catcher.html'">
+                    <span class="game-icon">💝</span>
+                    <h3>Heart Catcher</h3>
+                    <p>Catch falling hearts and score points!</p>
+                </div>
+
+                <!-- Trivia Quiz -->
+                <div class="game-card" onclick="window.location.href='games/trivia.html'">
+                    <span class="game-icon">❓</span>
+                    <h3>Love Trivia</h3>
+                    <p>Test your knowledge about love!</p>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <button id="back-btn" class="btn btn-secondary">
+                    ← Back to Proposal
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

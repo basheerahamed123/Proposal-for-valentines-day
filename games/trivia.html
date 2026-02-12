@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❓ Love Trivia ❓</title>
+    <link rel="stylesheet" href="games.css">
+</head>
+
+<body>
+    <canvas id="particles-canvas"></canvas>
+
+    <div class="game-container">
+        <div class="game-header">
+            <h1>❓ Love Trivia ❓</h1>
+            <p>Test your knowledge about love and romance!</p>
+        </div>
+
+        <div class="game-info">
+            <div class="info-item">
+                <span class="info-label">Question</span>
+                <span class="info-value" id="question-number">1/10</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Score</span>
+                <span class="info-value" id="score">0</span>
+            </div>
+        </div>
+
+        <div class="quiz-container">
+            <div id="quiz-content">
+                <div class="question-card">
+                    <p class="question-text" id="question"></p>
+                    <div class="answers-grid" id="answers"></div>
+                </div>
+            </div>
+
+            <div id="result-screen" class="hidden text-center">
+                <div class="glass-card">
+                    <h2>Quiz Complete! 🎉</h2>
+                    <p style="font-size: 1.5rem; margin: 1.5rem 0;">
+                        You scored <span id="final-score"
+                            style="color: var(--color-primary); font-weight: 700;">0</span> out of 10!
+                    </p>
+                    <p id="result-message" style="font-size: 1.25rem; color: var(--color-accent-light);"></p>
+                    <div style="margin-top: 2rem;">
+                        <button class="btn btn-primary" onclick="restartQuiz()">Play Again</button>
+                        <button class="btn btn-secondary" onclick="window.location.href='../index.html'">Back to
+                            Home</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-nav">
+            <button class="btn btn-primary" onclick="window.location.href='../index.html'">← Back to Home</button>
+        </div>
+    </div>
+
+    <script src="trivia.js"></script>
+</body>
+
+</html>
